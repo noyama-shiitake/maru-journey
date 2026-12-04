@@ -23,12 +23,13 @@
   article.day h2 .dnum{ color:var(--accent); }
   article.day .date{ color:var(--muted); font-size:13px; font-weight:700; letter-spacing:.06em; }
   article.day p{ margin:10px 0; font-size:15.5px; }
-  .photos{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:14px 0 4px; }
+  .photos{ display:flex; flex-direction:column; gap:14px; margin:14px 0 4px; }
   .photos figure{ margin:0; }
-  .photos figure:first-child{ grid-column:1 / -1; }
-  .photos figure:first-child img{ aspect-ratio:3/2; }
-  .photos img{ width:100%; height:100%; object-fit:cover; border-radius:12px; display:block; aspect-ratio:4/3; background:#eee; }
+  .photos img{ width:100%; object-fit:cover; border-radius:12px; display:block; aspect-ratio:3/2; background:#eee; }
   .photos figcaption{ font-size:12px; color:var(--muted); text-align:center; margin-top:4px; }
+  figure.hero{ margin:12px 0 4px; }
+  figure.hero img{ width:100%; object-fit:cover; border-radius:12px; display:block; aspect-ratio:3/2; background:#eee; }
+  figure.hero figcaption{ font-size:12px; color:var(--muted); text-align:center; margin-top:4px; }
   h3.sub{ font-size:15px; margin:18px 0 6px; color:var(--accent2); }
   ul.items{ margin:4px 0 8px; padding-left:20px; font-size:14.5px; }
   ul.items li{ margin:3px 0; }
@@ -50,7 +51,7 @@
   body.paging article.day{ display:none; }
   body.paging article.day.active{ display:block; }
   .loadmsg{ color:rgba(255,250,240,.88); text-align:center; padding:34px 10px; font-size:14.5px; }
-  @media (max-width:560px){ .photos{ grid-template-columns:1fr 1fr; } header.top h1{ font-size:24px; } }
+  @media (max-width:560px){ header.top h1{ font-size:24px; } }
 </style>
 </head>
 <body>
