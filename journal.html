@@ -25,6 +25,8 @@
   article.day p{ margin:10px 0; font-size:15.5px; }
   .photos{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:14px 0 4px; }
   .photos figure{ margin:0; }
+  .photos figure:first-child{ grid-column:1 / -1; }
+  .photos figure:first-child img{ aspect-ratio:3/2; }
   .photos img{ width:100%; height:100%; object-fit:cover; border-radius:12px; display:block; aspect-ratio:4/3; background:#eee; }
   .photos figcaption{ font-size:12px; color:var(--muted); text-align:center; margin-top:4px; }
   h3.sub{ font-size:15px; margin:18px 0 6px; color:var(--accent2); }
