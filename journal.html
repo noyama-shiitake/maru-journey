@@ -101,7 +101,7 @@
         next=document.getElementById('pgNext'),
         count=document.getElementById('pgCount');
     if(!pager||!sel||!prev||!next||!count) return;
-    days.forEach(function(d,i){
+    for(var i=days.length-1;i>=0;i--){ var d=days[i]; // newest first (user 2026-12-24)
       var h=d.querySelector('h2'), dn=d.querySelector('.dnum'), dt=d.querySelector('.date');
       var title=h?h.textContent.replace(/\s+/g,' ').trim():'';
       if(dn) title=title.replace(dn.textContent.trim(),'').trim();
@@ -109,7 +109,7 @@
       o.value=i;
       o.textContent='Day '+(i+1)+' '+title+(dt?'｜'+dt.textContent.replace(/\s+/g,' ').trim():'');
       sel.appendChild(o);
-    });
+    }
     document.body.classList.add('paging');
     pager.hidden=false;
     var cur=days.length-1;
